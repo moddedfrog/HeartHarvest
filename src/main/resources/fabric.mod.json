@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "heart_harvest",
+	"version": "${version}",
+	"name": "Heart Harvest",
+	"description": "Kill mobs to gain hearts, the harder the mob, the greater the health!",
+	"authors": [
+		"FROG__MAN"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/user/FROG__MAN",
+		"sources": "https://github.com/moddedfrog"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/heart_harvest/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.frog.HeartHarvest"
+		],
+		"client": [
+			"net.frog.HeartHarvestClient"
+		]
+	},
+	"mixins": [
+		"heart_harvest.mixins.json",
+		{
+			"config": "heart_harvest.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": ">=1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
